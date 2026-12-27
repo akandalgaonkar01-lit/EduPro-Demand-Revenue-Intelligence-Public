@@ -1,0 +1,138 @@
+{
+  "data_quality": {
+    "rows": {
+      "Users": 3000,
+      "Teachers": 60,
+      "Courses": 60,
+      "Transactions": 10000
+    },
+    "missing_values": 0,
+    "duplicate_transaction_ids": 0,
+    "duplicate_user_course_pairs": 0,
+    "orphan_course_ids": 0,
+    "orphan_teacher_ids": 0,
+    "orphan_user_ids": 0,
+    "date_min": "2025-01-01",
+    "date_max": "2025-12-30",
+    "zero_amount_tx": 6403,
+    "paid_tx": 3597,
+    "negative_amount_tx": 0,
+    "paid_amount_equals_price_share": 1.0,
+    "free_courses_with_revenue": 0,
+    "total_revenue": 911323.47,
+    "courses_without_tx": 0
+  },
+  "demand_structure": {
+    "enroll_mean": 166.66666666666666,
+    "enroll_sd": 12.523424379621192,
+    "enroll_min": 140,
+    "enroll_max": 196,
+    "poisson_sd_expected": 12.909944487358056,
+    "chi2_courses_stat": 55.52000000000001,
+    "chi2_courses_p": 0.6045559445626619,
+    "chi2_months_stat": 21.106399999999997,
+    "chi2_months_p": 0.03228532442230382,
+    "course_month_dispersion": 0.9564394993045897,
+    "eb_weight_full_year": 0.0,
+    "monthly_enroll_min": 762,
+    "monthly_enroll_max": 899,
+    "heterogeneity": {
+      "moment_estimate_tau2": -9.830508474576249,
+      "tau_upper95": 8.0,
+      "tau_for_80pct_power": 10.0,
+      "mean_annual_enrollments": 166.66666666666666
+    }
+  },
+  "group_tests_kruskal_p": {
+    "CourseCategory": 0.36508084787678885,
+    "CourseLevel": 0.16918903724013334,
+    "CourseType": 0.21092116294775165,
+    "PriceBand": 0.2972469509256579
+  },
+  "price_sensitivity": {
+    "n_paid_courses": 22,
+    "elasticity": -0.009554221825174578,
+    "elasticity_ci95": [
+      -0.03266445885203385,
+      0.018287386850974016
+    ],
+    "paid_mean_enroll": 163.5,
+    "free_mean_enroll": 168.5,
+    "paid_vs_free_mwu_p": 0.21373467873250585
+  },
+  "teacher_structure": {
+    "n_teachers": 60,
+    "top2_share_of_tx": 0.6086,
+    "top1_tx": 3061,
+    "median_tx_per_teacher": 56.5,
+    "expertise_match_rate": 0.4111,
+    "expertise_match_chance_rate": 0.08333333333333333,
+    "teachers_per_course_min": 7,
+    "teachers_per_course_max": 30,
+    "corr_teacher_rating_vs_volume": -0.012022071087860724,
+    "rho_rating_vs_volume": -0.012022071087860724,
+    "p_rating_vs_volume": 0.9273599836170756,
+    "rho_experience_vs_volume": 0.09006832828228115,
+    "p_experience_vs_volume": 0.49373327355784435
+  },
+  "panel": {
+    "rows": 540,
+    "n_features": 39,
+    "n_features_with_rating": 44,
+    "train_first_month": 4,
+    "test_months": [
+      10,
+      11,
+      12
+    ]
+  },
+  "backtest": {
+    "best_enrollment_model_overall": "EB shrinkage (recommended)",
+    "best_ml_enrollment_model": "Lasso",
+    "ml_models_significantly_better_than_platform_mean": [],
+    "ml_models_significantly_worse_than_platform_mean": [
+      "Gradient Boosting",
+      "Last month (baseline)"
+    ],
+    "revenue_models_significantly_better_than_price_x_mean": [],
+    "best_revenue_paid_model": "Price x EB shrinkage (recommended)",
+    "best_category_model": "Price x EB shrinkage (recommended)",
+    "with_rating_best": "EB shrinkage (recommended)",
+    "with_rating_best_ml": "Lasso",
+    "with_rating_best_ml_mae": 2.815340197613086
+  },
+  "cold_start": {
+    "primary_feature_set": "A. Pre-launch only (price, duration, level, category)",
+    "n_features_prelaunch": 24,
+    "n_courses": 60,
+    "baseline_mae": 0.8483217592592591,
+    "best_model": "Mean (baseline)",
+    "best_r2_excl_baseline": -0.064512401660583,
+    "models_significantly_better_than_mean": [],
+    "deployed_mode": "platform_mean",
+    "ridge_alpha": 316.2277660168379
+  },
+  "forecast": {
+    "platform_enroll_per_month": 833.3333333333334,
+    "platform_revenue_per_month": 77488.61111111111,
+    "platform_revenue_3m": 232412.70761499996,
+    "platform_revenue_3m_80pct": [
+      221211.01200000002,
+      243739.506
+    ]
+  },
+  "monetisation": {
+    "median_paid_price": 280.71000000000004,
+    "free_courses": 38,
+    "free_courses_rating_ge_4": 12
+  },
+  "environment": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5"
+  }
+}

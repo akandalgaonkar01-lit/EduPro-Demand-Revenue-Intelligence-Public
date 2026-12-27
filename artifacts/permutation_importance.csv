@@ -1,0 +1,79 @@
+target,feature,importance_MAE_increase,std
+Enrollment,hist_n,0.0,0.0
+Enrollment,hist_mean,0.008623873851306902,0.009277894807218513
+Enrollment,lag1,-0.006500218143510924,0.006730664685880245
+Enrollment,lag2,-0.007734881167858617,0.017700939850571862
+Enrollment,roll3,-0.0032551434549922043,0.008379630931324598
+Enrollment,hist_rev_mean,0.009377029575050407,0.016819772669958783
+Enrollment,rev_per_enroll,0.0,0.0
+Enrollment,price,0.0,0.0
+Enrollment,duration,-0.004155075635240942,0.012538688848915583
+Enrollment,level_ord,0.0,0.0
+Enrollment,is_paid,0.0,0.0
+Enrollment,pband_free,0.0,0.0
+Enrollment,pband_low,0.0,0.0
+Enrollment,pband_medium,-0.00020408834394685844,0.001196209599794387
+Enrollment,pband_high,0.0,0.0
+Enrollment,dur_short,0.0,0.0
+Enrollment,dur_medium,0.0007894379733191404,0.0007028182293205363
+Enrollment,dur_long,0.0,0.0
+Enrollment,dur_very_long,0.0,0.0
+Enrollment,cat_Artificial Intelligence,-0.0047598388749755605,0.007938793383860944
+Enrollment,cat_Business,0.0,0.0
+Enrollment,cat_Cybersecurity,0.0,0.0
+Enrollment,cat_Data Science,0.014113737629187374,0.01617590776354952
+Enrollment,cat_Design,0.0,0.0
+Enrollment,cat_Digital Marketing,0.0,0.0
+Enrollment,cat_Finance,0.0,0.0
+Enrollment,cat_Machine Learning,0.0,0.0
+Enrollment,cat_Marketing,0.0032273761853428783,0.0038901259660650074
+Enrollment,cat_Programming,-0.00026762237639916067,0.0003579658770263273
+Enrollment,cat_Project Management,0.0,0.0
+Enrollment,cat_Web Development,0.0,0.0
+Enrollment,t_rating,-0.006042223624618703,0.029626610110309586
+Enrollment,t_yoe,-0.019135214629576385,0.013194130360068163
+Enrollment,t_match,-0.017379536139246247,0.015197262754620333
+Enrollment,t_nteachers,-0.006881611948278632,0.014939500825536332
+Enrollment,exp_junior,0.0,0.0
+Enrollment,exp_mid,0.0,0.0
+Enrollment,exp_senior,0.0,0.0
+Enrollment,exp_expert,0.0,0.0
+Revenue,hist_n,0.0,0.0
+Revenue,hist_mean,1.760741694315243,1.8918905188261346
+Revenue,lag1,-0.49232905202099836,0.8838546276704341
+Revenue,lag2,4.271171159564403,1.7605236917871885
+Revenue,roll3,13.059841169555815,7.635932520589313
+Revenue,hist_rev_mean,1570.6880262308732,114.1324122139073
+Revenue,rev_per_enroll,0.0,0.0
+Revenue,price,0.0,0.0
+Revenue,duration,-0.16324380391387383,1.1943503992191804
+Revenue,level_ord,0.0,0.0
+Revenue,is_paid,0.0,0.0
+Revenue,pband_free,0.0,0.0
+Revenue,pband_low,0.0,0.0
+Revenue,pband_medium,5.7490241691852075,2.2752858906274165
+Revenue,pband_high,25.602769688067912,4.928138694933059
+Revenue,dur_short,0.0,0.0
+Revenue,dur_medium,0.0,0.0
+Revenue,dur_long,0.0,0.0
+Revenue,dur_very_long,0.0,0.0
+Revenue,cat_Artificial Intelligence,-0.4451617099207169,0.24522355232773324
+Revenue,cat_Business,-0.022809197602564762,0.26147981436779055
+Revenue,cat_Cybersecurity,0.0,0.0
+Revenue,cat_Data Science,0.0020527888425666183,0.04317368440995014
+Revenue,cat_Design,0.0,0.0
+Revenue,cat_Digital Marketing,0.0,0.0
+Revenue,cat_Finance,0.0,0.0
+Revenue,cat_Machine Learning,0.0,0.0
+Revenue,cat_Marketing,0.0,0.0
+Revenue,cat_Programming,0.0,0.0
+Revenue,cat_Project Management,0.0,0.0
+Revenue,cat_Web Development,0.0,0.0
+Revenue,t_rating,-5.147213892686916,5.922828103804144
+Revenue,t_yoe,-2.60668668286977,0.8258823667255154
+Revenue,t_match,-5.879069320373978,3.3253558127948017
+Revenue,t_nteachers,-3.792663894504066,2.0600419345847953
+Revenue,exp_junior,0.0,0.0
+Revenue,exp_mid,0.0,0.0
+Revenue,exp_senior,0.0,0.0
+Revenue,exp_expert,0.0,0.0

@@ -1,0 +1,19 @@
+FeatureSet,Model,MAE,RMSE,R2
+"A. Pre-launch only (price, duration, level, category)",Mean (baseline),0.8483217592592591,1.0500023250965491,-0.029506427863833017
+"A. Pre-launch only (price, duration, level, category)",Ridge,0.8711281646500455,1.072408040004692,-0.07413013925119932
+"A. Pre-launch only (price, duration, level, category)",Lasso,0.8713642158250157,1.0672925693615969,-0.064512401660583
+"A. Pre-launch only (price, duration, level, category)",Random Forest,0.8840979491826157,1.0766939681254046,-0.08285398647078715
+"A. Pre-launch only (price, duration, level, category)",Gradient Boosting,0.9076054238434297,1.1099400184833774,-0.15117213847442973
+"A. Pre-launch only (price, duration, level, category)",Linear Regression,1.12239146138583,1.372948469087974,-0.7703460830908264
+B. A + course rating (post-launch; sensitivity only),Random Forest,0.8324420365607068,1.027467156458471,0.013790495087635407
+B. A + course rating (post-launch; sensitivity only),Mean (baseline),0.8483217592592591,1.0500023250965491,-0.029506427863833017
+B. A + course rating (post-launch; sensitivity only),Gradient Boosting,0.8497457226898995,1.050559208351508,-0.031784525250657274
+B. A + course rating (post-launch; sensitivity only),Ridge,0.8560260143869481,1.0473148590196855,-0.025291006148059562
+B. A + course rating (post-launch; sensitivity only),Lasso,0.8858221455783939,1.0877757412279163,-0.10620920699768668
+B. A + course rating (post-launch; sensitivity only),Linear Regression,1.125629004716041,1.3762162427293745,-0.7768508958686192
+C. Full set incl. historical instructor mix (NOT available pre-launch; leakage check),Random Forest,0.8331272193391388,1.0335829400418393,0.002106947444655788
+C. Full set incl. historical instructor mix (NOT available pre-launch; leakage check),Gradient Boosting,0.8477090606812332,1.0685620131745361,-0.0672218600054664
+C. Full set incl. historical instructor mix (NOT available pre-launch; leakage check),Mean (baseline),0.8483217592592591,1.0500023250965491,-0.029506427863833017
+C. Full set incl. historical instructor mix (NOT available pre-launch; leakage check),Ridge,0.86381541109214,1.0509368413620617,-0.0323376281848535
+C. Full set incl. historical instructor mix (NOT available pre-launch; leakage check),Lasso,0.8825227239076894,1.0830689472176285,-0.0966908555026896
+C. Full set incl. historical instructor mix (NOT available pre-launch; leakage check),Linear Regression,1.2063880013018924,1.502334605552945,-1.1193565617493886

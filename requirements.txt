@@ -1,0 +1,10 @@
+# Versions below are the ones train.py and the tests were actually run with (Python 3.12.3).
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+# The dashboard code is verified against a stubbed Streamlit only (Streamlit was not installable in the build
+# sandbox). After installing, run `pip freeze | grep -i streamlit` and pin the version you confirm works.
+streamlit>=1.33
